@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Balala Folo | Instagram Promotion & Growth</title>
+  <meta name="description" content="Balala Folo helps you boost Instagram reach, views and engagement with real promotion campaigns + growth strategy. Order via WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://balala554.github.io/balala-folo/" />
+
+  <!-- Open Graph (WhatsApp/Facebook preview) -->
+  <meta property="og:title" content="Balala Folo | Instagram Promotion & Growth" />
+  <meta property="og:description" content="Real promotion campaigns + growth strategy. Order via WhatsApp." />
+  <meta property="og:type" content="website" />
+  <!-- إذا بغيتي صورة فـ WhatsApp: زيد ملف og.png فالريبو وبدّل هاد الرابط -->
+  <meta property="og:image" content="https://balala554.github.io/balala-folo/og.png" />
+
+  <style>
+    :root{
+      --bg:#0b0b10; --card:#11111a; --text:#f3f4f6; --muted:#b7bcc8;
+      --brand:#7c3aed; --brand2:#2563eb; --border:rgba(255,255,255,.10);
+      --radius:18px; --shadow:0 16px 40px rgba(0,0,0,.45);
+      --max:1120px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      background:
+        radial-gradient(1200px 600px at 10% 0%, rgba(124,58,237,.25), transparent 60%),
+        radial-gradient(1000px 500px at 90% 10%, rgba(37,99,235,.22), transparent 55%),
+        var(--bg);
+      color:var(--text);
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px}
+    header{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(10px);
+      background: rgba(11,11,16,.72);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:14px}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:900}
+    .logo{width:44px; height:44px}
+    .links{display:flex; gap:14px; flex-wrap:wrap}
+    .links a{color:var(--muted); font-weight:700; font-size:14px}
+    .links a:hover{color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:12px 16px; border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      font-weight:900;
+      cursor:pointer;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      box-shadow: var(--shadow);
+    }
+    .card{
+      background: rgba(255,255,255,.03);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .hero{
+      padding:36px 0 10px;
+      display:grid; grid-template-columns: 1.15fr .85fr; gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .links{display:none}
+    }
+    h1{margin:0 0 10px; font-size:42px; line-height:1.08}
+    @media (max-width:480px){ h1{font-size:34px} }
+    .sub{color:var(--muted); font-size:16px; line-height:1.6; max-width:60ch}
+    .pill{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted); font-weight:800; font-size:13px;
+    }
+    .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+    @media (max-width:900px){ .grid3{grid-template-columns:1fr} }
+    .title{font-size:13px; color:var(--muted); font-weight:900; letter-spacing:.12em; text-transform:uppercase}
+    .sec{padding:22px 0}
+    .muted{color:var(--muted)}
+    .kpi{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px}
+    @media(max-width:720px){ .kpi{grid-template-columns:1fr} }
+    .kpi .n{font-size:22px; font-weight:1000}
+    .kpi .l{font-size:13px; color:var(--muted); font-weight:800}
+
+    .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+    .badge{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      padding:8px 10px;
+      border-radius:999px;
+      font-weight:900;
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    .form{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    @media(max-width:720px){ .form{grid-template-columns:1fr} }
+    input, select, textarea{
+      width:100%; padding:12px 12px; border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      outline:none;
+    }
+    textarea{min-height:110px; resize:vertical}
+
+    .price{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
+    .tag{
+      font-size:12px; font-weight:1000;
+      padding:6px 10px; border-radius:999px;
+      background: rgba(124,58,237,.18);
+      border:1px solid rgba(124,58,237,.35);
+      color:#e9ddff;
+    }
+    .whatsapp-float{
+      position:fixed; right:18px; bottom:18px; z-index:50;
+      border:none; cursor:pointer;
+      padding:13px 16px; border-radius:16px;
+      background: #22c55e;
+      color:#052e16; font-weight:1000;
+      box-shadow: var(--shadow);
+    }
+
+    /* FAQ */
+    details{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      border-radius:16px;
+      padding:12px 14px;
+    }
+    details summary{cursor:pointer; font-weight:950}
+    details p{margin:10px 0 0; color:var(--muted); line-height:1.6}
+
+    footer{padding:24px 0 70px; border-top:1px solid var(--border); color:var(--muted)}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <!-- LOGO SVG -->
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7c3aed"/>
+            <stop offset="1" stop-color="#2563eb"/>
+          </linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="16" fill="url(#g)"/>
+        <path d="M18 40c6-10 12-16 18-16 6 0 10 4 10 10 0 8-7 12-16 12H18z" fill="rgba(255,255,255,.92)"/>
+        <circle cx="42" cy="26" r="5" fill="rgba(255,255,255,.92)"/>
+      </svg>
+      <div>
+        <div style="font-size:16px;">Balala Folo</div>
+        <div style="font-size:12px; color:var(--muted); font-weight:800;">Instagram Promotion & Growth</div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <a class="btn primary" href="#contact">Order</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="card">
+      <div class="pill">✅ Real promotion • Real audience • Real results</div>
+      <h1>Boost your Instagram the smart way.</h1>
+      <p class="sub">
+        We help creators & brands increase reach, views and engagement with real promotion campaigns + growth strategy.
+      </p>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px">
+        <a class="btn primary" href="#contact">Order on WhatsApp</a>
+        <a class="btn" href="#services">View services</a>
+      </div>
+
+      <div class="badges">
+        <div class="badge">✅ No password needed</div>
+        <div class="badge">✅ Safe & secure</div>
+        <div class="badge">✅ Fast support</div>
+        <div class="badge">✅ Real promotion</div>
+      </div>
+
+      <!-- Counters -->
+      <div class="kpi">
+        <div class="card" style="box-shadow:none">
+          <div class="n" id="c1">0</div>
+          <div class="l">Orders completed</div>
+        </div>
+        <div class="card" style="box-shadow:none">
+          <div class="n" id="c2">0</div>
+          <div class="l">Impressions delivered</div>
+        </div>
+        <div class="card" style="box-shadow:none">
+          <div class="n" id="c3">0</div>
+          <div class="l">Happy clients</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Order -->
+    <aside class="card">
+      <div class="title">Quick order</div>
+      <p class="muted" style="margin-top:10px">
+        Send your IG @username + pick a service. We reply fast.
+      </p>
+
+      <form id="leadForm" class="sec" style="padding-top:8px">
+        <div class="form">
+          <input id="ig" placeholder="Instagram @username" required />
+          <select id="service" required>
+            <option value="">Select a service</option>
+            <option value="Views Boost (Promotion)">Views Boost (Promotion)</option>
+            <option value="Engagement Boost (Likes/Interaction)">Engagement Boost (Likes/Interaction)</option>
+            <option value="Followers Growth (Targeted)">Followers Growth (Targeted)</option>
+          </select>
+        </div>
+
+        <div class="form" style="margin-top:12px">
+          <select id="qty" required>
+            <option value="">Choose quantity</option>
+            <option value="1000">1000</option>
+            <option value="2000">2000</option>
+            <option value="5000">5000</option>
+            <option value="10000">10000</option>
+          </select>
+          <select id="pay" required>
+            <option value="">Payment</option>
+            <option value="Cash (in person)">Cash (in person)</option>
+            <option value="Bank transfer">Bank transfer</option>
+          </select>
+        </div>
+
+        <textarea id="details" placeholder="Any details (niche / country / goal)..." style="margin-top:12px"></textarea>
+
+        <button class="btn primary" style="width:100%; margin-top:12px" type="submit">
+          Send on WhatsApp
+        </button>
+
+        <div class="muted" style="font-size:12px; margin-top:10px; line-height:1.5">
+          We don’t ask for your password. Prices are service fees. Promotion budget (if used) is paid by the client.
+        </div>
+      </form>
+    </aside>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="sec">
+    <div class="title">Services</div>
+    <h2 style="margin:10px 0 8px">What we do</h2>
+
+    <div class="grid3">
+      <div class="card">
+        <h3 style="margin:8px 0 6px">👀 Views Boost (Promotion)</h3>
+        <p class="muted" style="margin:0; line-height:1.6">Reach/impressions campaigns to get real visibility to targeted audiences.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin:8px 0 6px">❤️ Engagement Boost</h3>
+        <p class="muted" style="margin:0; line-height:1.6">Optimized for interactions (likes, comments, profile visits) depending on your goal.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin:8px 0 6px">➕ Followers Growth</h3>
+        <p class="muted" style="margin:0; line-height:1.6">Targeted growth strategy + promotion to attract interested followers.</p>
+      </div>
+    </div>
+
+    <!-- Delivery time -->
+    <div class="card" style="margin-top:14px; box-shadow:none">
+      <div class="title">Delivery time</div>
+      <div class="grid3" style="margin-top:12px">
+        <div class="card" style="box-shadow:none">
+          <div style="font-weight:1000">Views</div>
+          <div class="muted">1 – 24 hours</div>
+        </div>
+        <div class="card" style="box-shadow:none">
+          <div style="font-weight:1000">Engagement</div>
+          <div class="muted">1 – 12 hours</div>
+        </div>
+        <div class="card" style="box-shadow:none">
+          <div style="font-weight:1000">Followers Growth</div>
+          <div class="muted">24 – 72 hours</div>
+        </div>
+      </div>
+      <div class="muted" style="margin-top:10px; font-size:12px">
+        Delivery depends on niche, targeting and content quality.
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="sec">
+    <div class="title">Pricing</div>
+    <h2 style="margin:10px 0 8px">Simple packages (Service fee)</h2>
+    <p class="muted">Promotion budget (if used) is separate and paid by the client. These prices are our service fees.</p>
+
+    <div class="grid3" style="margin-top:14px">
+      <div class="card">
+        <div class="price">
+          <div>
+            <div style="font-weight:1000; font-size:18px">Views Boost</div>
+            <div class="muted" style="margin-top:6px">per 1000</div>
+          </div>
+          <div class="tag">Fast</div>
+        </div>
+        <div style="font-size:34px; font-weight:1000; margin-top:10px">5 MAD</div>
+        <ul class="muted" style="line-height:1.8; margin-top:10px">
+          <li>Targeting setup</li>
+          <li>Optimization</li>
+          <li>Basic report</li>
+        </ul>
+        <button class="btn primary" style="width:100%" onclick="quickWA('Views Boost (Promotion)','1000')">Order on WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <div class="price">
+          <div>
+            <div style="font-weight:1000; font-size:18px">Engagement Boost</div>
+            <div class="muted" style="margin-top:6px">per 1000</div>
+          </div>
+          <div class="tag">Best</div>
+        </div>
+        <div style="font-size:34px; font-weight:1000; margin-top:10px">5 MAD</div>
+        <ul class="muted" style="line-height:1.8; margin-top:10px">
+          <li>Engagement-focused</li>
+          <li>Creative tips</li>
+          <li>Weekly tweaks</li>
+        </ul>
+        <button class="btn primary" style="width:100%" onclick="quickWA('Engagement Boost (Likes/Interaction)','1000')">Order on WhatsApp</button>
+      </div>
+
+      <div class="card">
+        <div class="price">
+          <div>
+            <div style="font-weight:1000; font-size:18px">Followers Growth</div>
+            <div class="muted" style="margin-top:6px">per 1000</div>
+          </div>
+          <div class="tag">Targeted</div>
+        </div>
+        <div style="font-size:34px; font-weight:1000; margin-top:10px">15 MAD</div>
+        <ul class="muted" style="line-height:1.8; margin-top:10px">
+          <li>Targeted approach</li>
+          <li>Profile optimization tips</li>
+          <li>Growth checklist</li>
+        </ul>
+        <button class="btn primary" style="width:100%" onclick="quickWA('Followers Growth (Targeted)','1000')">Order on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="sec">
+    <div class="title">Reviews</div>
+    <h2 style="margin:10px 0 8px">What clients say</h2>
+
+    <div class="grid3" style="margin-top:14px">
+      <div class="card">
+        <div style="font-weight:1000">★★★★★</div>
+        <p class="muted" style="line-height:1.6; margin:10px 0 0">
+          “Service سريع وتواصل زوين. الحملة دارت نتائج مزيانة فالنّيش ديالي.”
+        </p>
+        <div class="muted" style="margin-top:10px; font-weight:800">@client_1</div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:1000">★★★★★</div>
+        <p class="muted" style="line-height:1.6; margin:10px 0 0">
+          “Good targeting and clear reporting. Reach improved in 24h.”
+        </p>
+        <div class="muted" style="margin-top:10px; font-weight:800">@client_2</div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:1000">★★★★★</div>
+        <p class="muted" style="line-height:1.6; margin:10px 0 0">
+          “الطريقة منظمة وخطة النمو فادتني بزاف فالمحتوى.”
+        </p>
+        <div class="muted" style="margin-top:10px; font-weight:800">@client_3</div>
+      </div>
+    </div>
+
+    <div class="muted" style="font-size:12px; margin-top:10px">
+      Tip: بدل @client_1/2/3 بأسماء زبناء حقيقيين من بعد.
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec">
+    <div class="title">FAQ</div>
+    <h2 style="margin:10px 0 8px">Questions people ask</h2>
+
+    <div class="grid3" style="grid-template-columns:1fr; gap:10px; margin-top:14px">
+      <details>
+        <summary>واش خاصني نعطيك الباسورد ديالي؟</summary>
+        <p>لا. ما كنحتاجوش كلمة السر نهائياً. غير @username والتفاصيل ديال الهدف ديالك.</p>
+      </details>
+
+      <details>
+        <summary>شحال كتاخذ الخدمة فالوقت؟</summary>
+        <p>كتبدّل حسب الخدمة والنيش. غالباً Views (1–24h)، Engagement (1–12h)، Followers growth (24–72h).</p>
+      </details>
+
+      <details>
+        <summary>واش كاين شي Risk؟</summary>
+        <p>حيت كنخدمو بطرق قانونية (promotion/strategy)، الريسك كيكون قليل. ولكن النتائج كتتأثر بالمحتوى والنيش والاستهداف.</p>
+      </details>
+
+      <details>
+        <summary>كيفاش كنخلص؟</summary>
+        <p>كتختار طريقة الخلاص فالفورم (Cash أو تحويل). وإذا استعملنا Ads budget كيكون مباشر عند Meta من طرف الزبون.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="sec">
+    <div class="card">
+      <div class="title">Contact</div>
+      <h2 style="margin:10px 0 8px">Order via WhatsApp</h2>
+      <p class="muted">Click and send your details — we reply fast.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+        <a class="btn primary" id="orderBottom" href="#">Order on WhatsApp</a>
+        <a class="btn" href="#pricing">See pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <div style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap">
+      <div>© <span id="year"></span> <strong>Balala Folo</strong></div>
+      <div class="muted">Real promotion • No password needed • WhatsApp support</div>
+    </div>
+  </footer>
+
+</main>
+
+<button class="whatsapp-float" id="waFloat">WhatsApp</button>
+
+<script>
+  // WhatsApp number (international, no +, no spaces)
+  const WHATSAPP_NUMBER = "212619343394";
+
+  const waUrl = (msg) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+  // Smart WhatsApp buttons from pricing cards
+  function quickWA(service, qty){
+    const msg = `Hi, I want to order from Balala Folo ✅\n\nService: ${service}\nQuantity: ${qty}\nIG: @username\n\nNotes:`;
+    window.open(waUrl(msg), "_blank");
+  }
+
+  // Default order buttons
+  const defaultMsg = "Hi, I want to order from Balala Folo ✅";
+  document.getElementById("orderBottom").href = waUrl(defaultMsg);
+
+  // Floating button
+  document.getElementById("waFloat").onclick = () => window.open(waUrl(defaultMsg), "_blank");
+
+  // Form -> WhatsApp
+  document.getElementById("leadForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const ig = document.getElementById("ig").value.trim();
+    const service = document.getElementById("service").value;
+    const qty = document.getElementById("qty").value;
+    const pay = document.getElementById("pay").value;
+    const details = document.getElementById("details").value.trim();
+
+    const msg =
+`سلام/Hi، بغيت نطلب خدمة من Balala Folo ✅
+
+IG: ${ig}
+Service: ${service}
+Quantity: ${qty}
+Payment: ${pay}
+Details: ${details || "—"}
+
+شكراً/Thanks`;
+
+    window.open(waUrl(msg), "_blank");
+  });
+
+  // Footer year
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Counters animation
+  function animateCount(id, target, suffix=""){
+    const el = document.getElementById(id);
+    const start = 0;
+    const duration = 900;
+    const t0 = performance.now();
+
+    function step(t){
+      const p = Math.min(1, (t - t0) / duration);
+      const val = Math.floor(start + (target - start) * p);
+      el.textContent = val.toLocaleString() + suffix;
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  // عدّل هاد الأرقام على حساب الخدمة ديالك
+  animateCount("c1", 1280, "+");
+  animateCount("c2", 980000, "+");
+  animateCount("c3", 420, "+");
+</script>
+
+</body>
+</html>
