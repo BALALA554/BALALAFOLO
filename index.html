@@ -9,25 +9,27 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://balala554.github.io/balala-folo/" />
 
-  <!-- Open Graph (WhatsApp/Facebook preview) -->
+  <!-- Open Graph preview (WhatsApp/Facebook) -->
   <meta property="og:title" content="Balala Folo | Instagram Promotion & Growth" />
   <meta property="og:description" content="Real promotion campaigns + growth strategy. Order via WhatsApp." />
   <meta property="og:type" content="website" />
-  <!-- إذا بغيتي صورة فـ WhatsApp: زيد ملف og.png فالريبو وبدّل هاد الرابط -->
+  <!-- (اختياري) زيد ملف og.png فالريبو باش يبان preview مزيان -->
   <meta property="og:image" content="https://balala554.github.io/balala-folo/og.png" />
 
   <style>
     :root{
       --bg:#0b0b10; --card:#11111a; --text:#f3f4f6; --muted:#b7bcc8;
-      --brand:#7c3aed; --brand2:#2563eb; --border:rgba(255,255,255,.10);
-      --radius:18px; --shadow:0 16px 40px rgba(0,0,0,.45);
+      --brand:#7c3aed; --brand2:#2563eb;
+      --ok:#22c55e; --warn:#f59e0b; --bad:#ef4444;
+      --border:rgba(255,255,255,.10);
+      --radius:18px; --shadow:0 16px 44px rgba(0,0,0,.45);
       --max:1120px;
     }
     *{box-sizing:border-box}
     body{
       margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
       background:
-        radial-gradient(1200px 600px at 10% 0%, rgba(124,58,237,.25), transparent 60%),
+        radial-gradient(1200px 600px at 12% 0%, rgba(124,58,237,.25), transparent 60%),
         radial-gradient(1000px 500px at 90% 10%, rgba(37,99,235,.22), transparent 55%),
         var(--bg);
       color:var(--text);
@@ -35,16 +37,16 @@
     a{color:inherit;text-decoration:none}
     .wrap{max-width:var(--max); margin:0 auto; padding:22px}
     header{
-      position:sticky; top:0; z-index:20;
+      position:sticky; top:0; z-index:30;
       backdrop-filter: blur(10px);
-      background: rgba(11,11,16,.72);
+      background: rgba(11,11,16,.74);
       border-bottom:1px solid var(--border);
     }
     .nav{display:flex; align-items:center; justify-content:space-between; gap:14px}
-    .brand{display:flex; align-items:center; gap:12px; font-weight:900}
-    .logo{width:44px; height:44px}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:950}
+    .logo{width:44px; height:44px; flex:0 0 auto}
     .links{display:flex; gap:14px; flex-wrap:wrap}
-    .links a{color:var(--muted); font-weight:700; font-size:14px}
+    .links a{color:var(--muted); font-weight:800; font-size:14px}
     .links a:hover{color:var(--text)}
     .btn{
       display:inline-flex; align-items:center; justify-content:center; gap:10px;
@@ -52,13 +54,23 @@
       border:1px solid var(--border);
       background: rgba(255,255,255,.04);
       color: var(--text);
-      font-weight:900;
+      font-weight:950;
       cursor:pointer;
+      user-select:none;
     }
     .btn.primary{
       border:none;
       background: linear-gradient(135deg, var(--brand), var(--brand2));
       box-shadow: var(--shadow);
+    }
+    .btn.good{
+      border:none;
+      background: linear-gradient(135deg, #16a34a, #22c55e);
+      color:#052e16;
+      box-shadow: var(--shadow);
+    }
+    .btn.ghost{
+      background: rgba(255,255,255,.02);
     }
     .card{
       background: rgba(255,255,255,.03);
@@ -67,34 +79,38 @@
       box-shadow: var(--shadow);
       padding:18px;
     }
+    .pill{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted); font-weight:900; font-size:13px;
+    }
+    .title{
+      font-size:13px; color:var(--muted); font-weight:950;
+      letter-spacing:.12em; text-transform:uppercase;
+    }
+    .sec{padding:22px 0}
+    .muted{color:var(--muted)}
+    h1{margin:0 0 10px; font-size:42px; line-height:1.08}
+    @media (max-width:480px){ h1{font-size:34px} }
+    h2{margin:10px 0 8px; font-size:26px}
+    .sub{color:var(--muted); font-size:16px; line-height:1.6; max-width:62ch}
+
     .hero{
-      padding:36px 0 10px;
-      display:grid; grid-template-columns: 1.15fr .85fr; gap:18px;
+      padding:34px 0 10px;
+      display:grid; grid-template-columns: 1.12fr .88fr; gap:18px;
       align-items:stretch;
     }
     @media (max-width: 900px){
       .hero{grid-template-columns:1fr}
       .links{display:none}
     }
-    h1{margin:0 0 10px; font-size:42px; line-height:1.08}
-    @media (max-width:480px){ h1{font-size:34px} }
-    .sub{color:var(--muted); font-size:16px; line-height:1.6; max-width:60ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:10px;
-      padding:8px 12px; border-radius:999px;
-      border:1px solid var(--border);
-      background: rgba(255,255,255,.03);
-      color:var(--muted); font-weight:800; font-size:13px;
-    }
+
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width: 900px){ .grid2{grid-template-columns:1fr} }
     .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
-    @media (max-width:900px){ .grid3{grid-template-columns:1fr} }
-    .title{font-size:13px; color:var(--muted); font-weight:900; letter-spacing:.12em; text-transform:uppercase}
-    .sec{padding:22px 0}
-    .muted{color:var(--muted)}
-    .kpi{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px}
-    @media(max-width:720px){ .kpi{grid-template-columns:1fr} }
-    .kpi .n{font-size:22px; font-weight:1000}
-    .kpi .l{font-size:13px; color:var(--muted); font-weight:800}
+    @media (max-width: 900px){ .grid3{grid-template-columns:1fr} }
 
     .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
     .badge{
@@ -102,10 +118,15 @@
       background: rgba(255,255,255,.03);
       padding:8px 10px;
       border-radius:999px;
-      font-weight:900;
+      font-weight:950;
       color:var(--muted);
       font-size:12px;
     }
+
+    .kpi{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px}
+    @media(max-width:720px){ .kpi{grid-template-columns:1fr} }
+    .kpi .n{font-size:22px; font-weight:1000}
+    .kpi .l{font-size:13px; color:var(--muted); font-weight:900}
 
     .form{display:grid; grid-template-columns:1fr 1fr; gap:12px}
     @media(max-width:720px){ .form{grid-template-columns:1fr} }
@@ -118,7 +139,7 @@
     }
     textarea{min-height:110px; resize:vertical}
 
-    .price{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
+    .priceRow{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
     .tag{
       font-size:12px; font-weight:1000;
       padding:6px 10px; border-radius:999px;
@@ -126,8 +147,9 @@
       border:1px solid rgba(124,58,237,.35);
       color:#e9ddff;
     }
+
     .whatsapp-float{
-      position:fixed; right:18px; bottom:18px; z-index:50;
+      position:fixed; right:18px; bottom:18px; z-index:60;
       border:none; cursor:pointer;
       padding:13px 16px; border-radius:16px;
       background: #22c55e;
@@ -145,7 +167,51 @@
     details summary{cursor:pointer; font-weight:950}
     details p{margin:10px 0 0; color:var(--muted); line-height:1.6}
 
+    /* Before/After mock cards */
+    .ba{
+      display:grid; grid-template-columns:1fr 1fr; gap:12px;
+      margin-top:12px;
+    }
+    @media(max-width:720px){ .ba{grid-template-columns:1fr} }
+    .shot{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      border-radius:16px;
+      padding:14px;
+    }
+    .bar{
+      height:10px; border-radius:999px; background: rgba(255,255,255,.06);
+      overflow:hidden; border:1px solid var(--border);
+      margin-top:10px;
+    }
+    .fill{height:100%; width:0%}
+    .fill.before{background: linear-gradient(135deg, rgba(239,68,68,.75), rgba(245,158,11,.75))}
+    .fill.after{background: linear-gradient(135deg, rgba(34,197,94,.75), rgba(37,99,235,.75))}
+
+    /* Offer banner */
+    .offer{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:12px 14px; border-radius:16px;
+      border:1px solid rgba(245,158,11,.35);
+      background: rgba(245,158,11,.10);
+      margin-top:14px;
+    }
+    .timer{
+      font-weight:1000;
+      padding:8px 10px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.25);
+      white-space:nowrap;
+    }
+
+    /* Blog */
+    .blogcard h3{margin:8px 0 6px}
+    .blogcard p{margin:0; color:var(--muted); line-height:1.6}
+    .readmore{margin-top:10px; display:inline-flex; gap:8px; align-items:center; font-weight:950; color:#e9ddff}
+
     footer{padding:24px 0 70px; border-top:1px solid var(--border); color:var(--muted)}
+    .small{font-size:12px; line-height:1.5}
   </style>
 </head>
 
@@ -168,14 +234,16 @@
       </svg>
       <div>
         <div style="font-size:16px;">Balala Folo</div>
-        <div style="font-size:12px; color:var(--muted); font-weight:800;">Instagram Promotion & Growth</div>
+        <div style="font-size:12px; color:var(--muted); font-weight:900;">Instagram Promotion & Growth</div>
       </div>
     </div>
 
     <div class="links">
       <a href="#services">Services</a>
+      <a href="#calculator">Calculator</a>
       <a href="#pricing">Pricing</a>
-      <a href="#reviews">Reviews</a>
+      <a href="#results">Results</a>
+      <a href="#blog">Blog</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </div>
@@ -189,22 +257,31 @@
   <!-- HERO -->
   <section class="hero">
     <div class="card">
-      <div class="pill">✅ Real promotion • Real audience • Real results</div>
+      <div class="pill">✅ Real promotion • Real audience • No password</div>
       <h1>Boost your Instagram the smart way.</h1>
       <p class="sub">
         We help creators & brands increase reach, views and engagement with real promotion campaigns + growth strategy.
       </p>
 
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px">
-        <a class="btn primary" href="#contact">Order on WhatsApp</a>
-        <a class="btn" href="#services">View services</a>
+        <a class="btn good" href="#contact">Order on WhatsApp</a>
+        <a class="btn ghost" href="#calculator">Check price</a>
       </div>
 
       <div class="badges">
-        <div class="badge">✅ No password needed</div>
+        <div class="badge">✅ No password required</div>
         <div class="badge">✅ Safe & secure</div>
-        <div class="badge">✅ Fast support</div>
-        <div class="badge">✅ Real promotion</div>
+        <div class="badge">✅ Fast WhatsApp support</div>
+        <div class="badge">✅ Strategy + promotion</div>
+      </div>
+
+      <!-- Limited offer -->
+      <div class="offer">
+        <div>
+          <div style="font-weight:1000">🔥 Limited Offer</div>
+          <div class="muted small">Order today and get a free optimization tip for your next Reel.</div>
+        </div>
+        <div class="timer" id="timer">00:00:00</div>
       </div>
 
       <!-- Counters -->
@@ -225,10 +302,10 @@
     </div>
 
     <!-- Quick Order -->
-    <aside class="card">
+    <aside class="card" id="contact">
       <div class="title">Quick order</div>
       <p class="muted" style="margin-top:10px">
-        Send your IG @username + pick a service. We reply fast.
+        Send your IG @username + choose service, niche and country. We reply fast.
       </p>
 
       <form id="leadForm" class="sec" style="padding-top:8px">
@@ -250,21 +327,61 @@
             <option value="5000">5000</option>
             <option value="10000">10000</option>
           </select>
+          <select id="niche" required>
+            <option value="">Select niche</option>
+            <option value="Gaming">Gaming 🎮</option>
+            <option value="Music">Music 🎵</option>
+            <option value="Business">Business 💼</option>
+            <option value="Personal Brand">Personal Brand 👤</option>
+          </select>
+        </div>
+
+        <div class="form" style="margin-top:12px">
+          <select id="country" required>
+            <option value="">Target country</option>
+            <option value="Morocco">Morocco 🇲🇦</option>
+            <option value="France">France 🇫🇷</option>
+            <option value="Spain">Spain 🇪🇸</option>
+            <option value="UK">UK 🇬🇧</option>
+            <option value="USA">USA 🇺🇸</option>
+            <option value="Other">Other</option>
+          </select>
           <select id="pay" required>
             <option value="">Payment</option>
-            <option value="Cash (in person)">Cash (in person)</option>
+            <option value="Cash">Cash</option>
             <option value="Bank transfer">Bank transfer</option>
           </select>
         </div>
 
-        <textarea id="details" placeholder="Any details (niche / country / goal)..." style="margin-top:12px"></textarea>
+        <textarea id="details" placeholder="Any details (goal / audience / link)..." style="margin-top:12px"></textarea>
 
-        <button class="btn primary" style="width:100%; margin-top:12px" type="submit">
+        <button class="btn good" style="width:100%; margin-top:12px" type="submit">
           Send on WhatsApp
         </button>
 
-        <div class="muted" style="font-size:12px; margin-top:10px; line-height:1.5">
-          We don’t ask for your password. Prices are service fees. Promotion budget (if used) is paid by the client.
+        <div class="muted small" style="margin-top:10px">
+          We don’t ask for your password. Prices are service fees. Results depend on niche, targeting and content.
+        </div>
+
+        <!-- Auto reply templates (copy) -->
+        <div style="margin-top:14px">
+          <div class="title">Auto-reply templates</div>
+          <div class="grid2" style="margin-top:10px">
+            <div class="card" style="box-shadow:none">
+              <div style="font-weight:1000">Reply #1 (fast)</div>
+              <p class="muted small" id="tpl1">
+                سلام 👋 مرحبا بك! صيفط ليا @username + الخدمة + العدد + الدولة/النيش، وغادي نجاوبك بالتأكيدات والوقت ✅
+              </p>
+              <button class="btn" type="button" onclick="copyText('tpl1')">Copy</button>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <div style="font-weight:1000">Reply #2 (details)</div>
+              <p class="muted small" id="tpl2">
+                Hi 👋 Thanks for your message! Please send: IG @username, service, quantity, niche, target country and your goal. We’ll confirm delivery time ✅
+              </p>
+              <button class="btn" type="button" onclick="copyText('tpl2')">Copy</button>
+            </div>
+          </div>
         </div>
       </form>
     </aside>
@@ -273,20 +390,26 @@
   <!-- SERVICES -->
   <section id="services" class="sec">
     <div class="title">Services</div>
-    <h2 style="margin:10px 0 8px">What we do</h2>
+    <h2>What we do</h2>
 
-    <div class="grid3">
+    <div class="grid3" style="margin-top:14px">
       <div class="card">
         <h3 style="margin:8px 0 6px">👀 Views Boost (Promotion)</h3>
-        <p class="muted" style="margin:0; line-height:1.6">Reach/impressions campaigns to get real visibility to targeted audiences.</p>
+        <p class="muted" style="margin:0; line-height:1.6">
+          Reach/impressions campaigns to get visibility to the right audience.
+        </p>
       </div>
       <div class="card">
         <h3 style="margin:8px 0 6px">❤️ Engagement Boost</h3>
-        <p class="muted" style="margin:0; line-height:1.6">Optimized for interactions (likes, comments, profile visits) depending on your goal.</p>
+        <p class="muted" style="margin:0; line-height:1.6">
+          Optimized for interactions (likes, comments, profile visits) based on your goal.
+        </p>
       </div>
       <div class="card">
         <h3 style="margin:8px 0 6px">➕ Followers Growth</h3>
-        <p class="muted" style="margin:0; line-height:1.6">Targeted growth strategy + promotion to attract interested followers.</p>
+        <p class="muted" style="margin:0; line-height:1.6">
+          Targeted growth strategy + optimization tips to attract interested followers.
+        </p>
       </div>
     </div>
 
@@ -307,8 +430,56 @@
           <div class="muted">24 – 72 hours</div>
         </div>
       </div>
-      <div class="muted" style="margin-top:10px; font-size:12px">
+      <div class="muted small" style="margin-top:10px">
         Delivery depends on niche, targeting and content quality.
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section id="calculator" class="sec">
+    <div class="title">Calculator</div>
+    <h2>Calculate price instantly</h2>
+    <p class="muted">Choose service + quantity to see price. (Service fee)</p>
+
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <div class="form">
+          <select id="calcService">
+            <option value="views">Views Boost — 5 MAD / 1000</option>
+            <option value="engagement">Engagement Boost — 5 MAD / 1000</option>
+            <option value="followers">Followers Growth — 15 MAD / 1000</option>
+          </select>
+          <input id="calcQty" type="number" min="1000" step="1000" value="1000" />
+        </div>
+
+        <div class="offer" style="margin-top:12px">
+          <div>
+            <div style="font-weight:1000">Total (MAD)</div>
+            <div class="muted small">Auto updates</div>
+          </div>
+          <div class="timer" id="calcTotal">0</div>
+        </div>
+
+        <div class="muted small" style="margin-top:10px">
+          Tip: quantities are in multiples of 1000 (1000 / 2000 / 5000 ...).
+        </div>
+
+        <button class="btn good" style="width:100%; margin-top:12px" onclick="orderFromCalculator()">
+          Order this package on WhatsApp
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="title">Example</div>
+        <p class="muted" style="margin-top:10px; line-height:1.7">
+          3000 Views → 15 MAD<br/>
+          7000 Engagement → 35 MAD<br/>
+          5000 Followers Growth → 75 MAD
+        </p>
+        <div class="muted small" style="margin-top:10px">
+          Prices are service fees. Results depend on niche, targeting and content quality.
+        </div>
       </div>
     </div>
   </section>
@@ -316,12 +487,14 @@
   <!-- PRICING -->
   <section id="pricing" class="sec">
     <div class="title">Pricing</div>
-    <h2 style="margin:10px 0 8px">Simple packages (Service fee)</h2>
-    <p class="muted">Promotion budget (if used) is separate and paid by the client. These prices are our service fees.</p>
+    <h2>Simple packages (Service fee)</h2>
+    <p class="muted">
+      Promotion budget (if used) is separate and paid by the client. These prices are our service fees.
+    </p>
 
     <div class="grid3" style="margin-top:14px">
       <div class="card">
-        <div class="price">
+        <div class="priceRow">
           <div>
             <div style="font-weight:1000; font-size:18px">Views Boost</div>
             <div class="muted" style="margin-top:6px">per 1000</div>
@@ -334,11 +507,11 @@
           <li>Optimization</li>
           <li>Basic report</li>
         </ul>
-        <button class="btn primary" style="width:100%" onclick="quickWA('Views Boost (Promotion)','1000')">Order on WhatsApp</button>
+        <button class="btn good" style="width:100%" onclick="quickWA('Views Boost (Promotion)','1000')">Order on WhatsApp</button>
       </div>
 
       <div class="card">
-        <div class="price">
+        <div class="priceRow">
           <div>
             <div style="font-weight:1000; font-size:18px">Engagement Boost</div>
             <div class="muted" style="margin-top:6px">per 1000</div>
@@ -347,15 +520,15 @@
         </div>
         <div style="font-size:34px; font-weight:1000; margin-top:10px">5 MAD</div>
         <ul class="muted" style="line-height:1.8; margin-top:10px">
-          <li>Engagement-focused</li>
+          <li>Goal-based optimization</li>
           <li>Creative tips</li>
           <li>Weekly tweaks</li>
         </ul>
-        <button class="btn primary" style="width:100%" onclick="quickWA('Engagement Boost (Likes/Interaction)','1000')">Order on WhatsApp</button>
+        <button class="btn good" style="width:100%" onclick="quickWA('Engagement Boost (Likes/Interaction)','1000')">Order on WhatsApp</button>
       </div>
 
       <div class="card">
-        <div class="price">
+        <div class="priceRow">
           <div>
             <div style="font-weight:1000; font-size:18px">Followers Growth</div>
             <div class="muted" style="margin-top:6px">per 1000</div>
@@ -368,84 +541,185 @@
           <li>Profile optimization tips</li>
           <li>Growth checklist</li>
         </ul>
-        <button class="btn primary" style="width:100%" onclick="quickWA('Followers Growth (Targeted)','1000')">Order on WhatsApp</button>
+        <button class="btn good" style="width:100%" onclick="quickWA('Followers Growth (Targeted)','1000')">Order on WhatsApp</button>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section id="reviews" class="sec">
-    <div class="title">Reviews</div>
-    <h2 style="margin:10px 0 8px">What clients say</h2>
+  <!-- RESULTS / BEFORE AFTER -->
+  <section id="results" class="sec">
+    <div class="title">Results</div>
+    <h2>Before / After (Example)</h2>
+    <p class="muted">This is a simple visual example. You can replace with real screenshots later.</p>
 
-    <div class="grid3" style="margin-top:14px">
-      <div class="card">
-        <div style="font-weight:1000">★★★★★</div>
-        <p class="muted" style="line-height:1.6; margin:10px 0 0">
-          “Service سريع وتواصل زوين. الحملة دارت نتائج مزيانة فالنّيش ديالي.”
-        </p>
-        <div class="muted" style="margin-top:10px; font-weight:800">@client_1</div>
+    <div class="ba">
+      <div class="shot">
+        <div style="display:flex; justify-content:space-between; gap:10px">
+          <div style="font-weight:1000">Before</div>
+          <div class="muted small">Low reach</div>
+        </div>
+        <div class="bar"><div class="fill before" id="beforeBar"></div></div>
+        <div class="muted small" style="margin-top:10px">Tip: weak hook / wrong targeting.</div>
       </div>
 
-      <div class="card">
-        <div style="font-weight:1000">★★★★★</div>
-        <p class="muted" style="line-height:1.6; margin:10px 0 0">
-          “Good targeting and clear reporting. Reach improved in 24h.”
-        </p>
-        <div class="muted" style="margin-top:10px; font-weight:800">@client_2</div>
-      </div>
-
-      <div class="card">
-        <div style="font-weight:1000">★★★★★</div>
-        <p class="muted" style="line-height:1.6; margin:10px 0 0">
-          “الطريقة منظمة وخطة النمو فادتني بزاف فالمحتوى.”
-        </p>
-        <div class="muted" style="margin-top:10px; font-weight:800">@client_3</div>
+      <div class="shot">
+        <div style="display:flex; justify-content:space-between; gap:10px">
+          <div style="font-weight:1000">After</div>
+          <div class="muted small">Better reach</div>
+        </div>
+        <div class="bar"><div class="fill after" id="afterBar"></div></div>
+        <div class="muted small" style="margin-top:10px">Tip: improved hook + right audience.</div>
       </div>
     </div>
 
-    <div class="muted" style="font-size:12px; margin-top:10px">
-      Tip: بدل @client_1/2/3 بأسماء زبناء حقيقيين من بعد.
+    <!-- Testimonials -->
+    <div class="sec" style="padding-bottom:0">
+      <div class="title">Testimonials</div>
+      <h2>What clients say</h2>
+
+      <div class="grid3" style="margin-top:14px">
+        <div class="card">
+          <div style="font-weight:1000">★★★★★</div>
+          <p class="muted" style="line-height:1.6; margin:10px 0 0">
+            “Service سريع وتواصل زوين. الحملة دارت نتائج مزيانة.”
+          </p>
+          <div class="muted" style="margin-top:10px; font-weight:900">@client_1</div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:1000">★★★★★</div>
+          <p class="muted" style="line-height:1.6; margin:10px 0 0">
+            “Good targeting and clear updates. Reach improved in 24h.”
+          </p>
+          <div class="muted" style="margin-top:10px; font-weight:900">@client_2</div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:1000">★★★★★</div>
+          <p class="muted" style="line-height:1.6; margin:10px 0 0">
+            “خطة النمو فادتني بزاف فالمحتوى والتوقيت.”
+          </p>
+          <div class="muted" style="margin-top:10px; font-weight:900">@client_3</div>
+        </div>
+      </div>
+
+      <div class="muted small" style="margin-top:10px">
+        بدل @client_1/2/3 بأسماء زبناء حقيقيين من بعد.
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog" class="sec">
+    <div class="title">Blog</div>
+    <h2>SEO articles</h2>
+    <p class="muted">Short articles to help you rank on Google.</p>
+
+    <div class="grid3" style="margin-top:14px">
+      <div class="card blogcard">
+        <h3>How to grow on Instagram in 2026</h3>
+        <p>3 things that matter: retention, consistency and audience targeting. Start with short Reels and strong hooks.</p>
+        <a class="readmore" href="#blog-post-1">Read →</a>
+      </div>
+      <div class="card blogcard">
+        <h3>Best posting times (simple method)</h3>
+        <p>Use Insights: post when your audience is active, then measure the first hour engagement to optimize.</p>
+        <a class="readmore" href="#blog-post-2">Read →</a>
+      </div>
+      <div class="card blogcard">
+        <h3>Hooks that increase watch time</h3>
+        <p>Open with a promise, a question, or a surprise. Keep it under 2 seconds, then deliver value fast.</p>
+        <a class="readmore" href="#blog-post-3">Read →</a>
+      </div>
+    </div>
+
+    <!-- Mini posts (simple anchors for Google) -->
+    <div class="sec" id="blog-post-1">
+      <div class="card" style="box-shadow:none">
+        <div class="title">Post</div>
+        <h2 style="margin:10px 0 8px">How to grow on Instagram in 2026</h2>
+        <p class="muted" style="line-height:1.7">
+          Focus on watch time (retention), post consistently, and target the right audience. Use strong hooks, short edits,
+          and clear content categories. Track what works and repeat it.
+        </p>
+      </div>
+    </div>
+    <div class="sec" id="blog-post-2">
+      <div class="card" style="box-shadow:none">
+        <div class="title">Post</div>
+        <h2 style="margin:10px 0 8px">Best posting times (simple method)</h2>
+        <p class="muted" style="line-height:1.7">
+          Check Instagram Insights for audience activity. Post at peak times, then compare results over 7 days.
+          The first hour engagement matters a lot.
+        </p>
+      </div>
+    </div>
+    <div class="sec" id="blog-post-3">
+      <div class="card" style="box-shadow:none">
+        <div class="title">Post</div>
+        <h2 style="margin:10px 0 8px">Hooks that increase watch time</h2>
+        <p class="muted" style="line-height:1.7">
+          Great hooks: “Watch this”, “Don’t do this mistake”, “3 tips in 10 seconds”, or a quick shock + solution.
+          Keep the pace fast and remove dead moments.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- FAQ -->
   <section id="faq" class="sec">
     <div class="title">FAQ</div>
-    <h2 style="margin:10px 0 8px">Questions people ask</h2>
+    <h2>Questions people ask</h2>
 
     <div class="grid3" style="grid-template-columns:1fr; gap:10px; margin-top:14px">
       <details>
         <summary>واش خاصني نعطيك الباسورد ديالي؟</summary>
-        <p>لا. ما كنحتاجوش كلمة السر نهائياً. غير @username والتفاصيل ديال الهدف ديالك.</p>
+        <p>لا. ما كنحتاجوش كلمة السر نهائياً. غير @username والتفاصيل ديال الخدمة والهدف.</p>
+      </details>
+
+      <details>
+        <summary>كيفاش كنخدمو؟</summary>
+        <p>كنخدمو بطرق قانونية: optimization + targeting + promotion strategy (وممكن ads budget كيكون عند Meta من طرف الزبون).</p>
       </details>
 
       <details>
         <summary>شحال كتاخذ الخدمة فالوقت؟</summary>
-        <p>كتبدّل حسب الخدمة والنيش. غالباً Views (1–24h)، Engagement (1–12h)، Followers growth (24–72h).</p>
-      </details>
-
-      <details>
-        <summary>واش كاين شي Risk؟</summary>
-        <p>حيت كنخدمو بطرق قانونية (promotion/strategy)، الريسك كيكون قليل. ولكن النتائج كتتأثر بالمحتوى والنيش والاستهداف.</p>
+        <p>Views (1–24h)، Engagement (1–12h)، Followers growth (24–72h). كيتبدّل حسب النيش والمحتوى.</p>
       </details>
 
       <details>
         <summary>كيفاش كنخلص؟</summary>
-        <p>كتختار طريقة الخلاص فالفورم (Cash أو تحويل). وإذا استعملنا Ads budget كيكون مباشر عند Meta من طرف الزبون.</p>
+        <p>Cash أو تحويل. وإذا استعملنا ads budget كيكون مباشر عند Meta من طرف الزبون.</p>
       </details>
+    </div>
+
+    <!-- Terms -->
+    <div class="sec" style="padding-bottom:0">
+      <div class="card" style="box-shadow:none">
+        <div class="title">Terms</div>
+        <h2 style="margin:10px 0 8px">Service terms (Mini contract)</h2>
+        <ul class="muted" style="line-height:1.85; margin-top:10px">
+          <li>No password required — we never ask for it.</li>
+          <li>Results depend on niche, content quality and targeting.</li>
+          <li>Once the service starts, changes/refunds may not be possible.</li>
+          <li>Client must provide correct IG username and targeting info.</li>
+        </ul>
+        <div class="muted small" style="margin-top:8px">
+          You can edit these terms anytime.
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="sec">
+  <!-- CONTACT (bottom) -->
+  <section class="sec">
     <div class="card">
       <div class="title">Contact</div>
-      <h2 style="margin:10px 0 8px">Order via WhatsApp</h2>
+      <h2>Order via WhatsApp</h2>
       <p class="muted">Click and send your details — we reply fast.</p>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
-        <a class="btn primary" id="orderBottom" href="#">Order on WhatsApp</a>
-        <a class="btn" href="#pricing">See pricing</a>
+        <a class="btn good" id="orderBottom" href="#">Order on WhatsApp</a>
+        <a class="btn" href="#calculator">Use calculator</a>
       </div>
     </div>
   </section>
@@ -462,30 +736,56 @@
 <button class="whatsapp-float" id="waFloat">WhatsApp</button>
 
 <script>
-  // WhatsApp number (international, no +, no spaces)
-  const WHATSAPP_NUMBER = "212619343394";
+  // =============================
+  // CONFIG
+  // =============================
+  const WHATSAPP_NUMBER = "212619343394"; // no +, no spaces
 
+  // Price per 1000 (service fees)
+  const PRICES = {
+    views: 5,
+    engagement: 5,
+    followers: 15
+  };
+
+  // =============================
+  // HELPERS
+  // =============================
   const waUrl = (msg) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+  function copyText(id){
+    const t = document.getElementById(id)?.innerText || "";
+    navigator.clipboard.writeText(t).then(() => {
+      alert("Copied ✅");
+    }).catch(() => {
+      alert("Copy failed — copy manually");
+    });
+  }
 
   // Smart WhatsApp buttons from pricing cards
   function quickWA(service, qty){
-    const msg = `Hi, I want to order from Balala Folo ✅\n\nService: ${service}\nQuantity: ${qty}\nIG: @username\n\nNotes:`;
+    const msg = `Hi, I want to order from Balala Folo ✅
+
+Service: ${service}
+Quantity: ${qty}
+Niche: (write your niche)
+Country: (target)
+IG: @username
+
+Notes:`;
     window.open(waUrl(msg), "_blank");
   }
 
-  // Default order buttons
-  const defaultMsg = "Hi, I want to order from Balala Folo ✅";
-  document.getElementById("orderBottom").href = waUrl(defaultMsg);
-
-  // Floating button
-  document.getElementById("waFloat").onclick = () => window.open(waUrl(defaultMsg), "_blank");
-
-  // Form -> WhatsApp
+  // =============================
+  // FORM -> WHATSAPP
+  // =============================
   document.getElementById("leadForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const ig = document.getElementById("ig").value.trim();
     const service = document.getElementById("service").value;
     const qty = document.getElementById("qty").value;
+    const niche = document.getElementById("niche").value;
+    const country = document.getElementById("country").value;
     const pay = document.getElementById("pay").value;
     const details = document.getElementById("details").value.trim();
 
@@ -495,6 +795,8 @@
 IG: ${ig}
 Service: ${service}
 Quantity: ${qty}
+Niche: ${niche}
+Target country: ${country}
 Payment: ${pay}
 Details: ${details || "—"}
 
@@ -503,10 +805,60 @@ Details: ${details || "—"}
     window.open(waUrl(msg), "_blank");
   });
 
-  // Footer year
-  document.getElementById("year").textContent = new Date().getFullYear();
+  // Default order buttons
+  const defaultMsg = "Hi, I want to order from Balala Folo ✅";
+  document.getElementById("orderBottom").href = waUrl(defaultMsg);
+  document.getElementById("waFloat").onclick = () => window.open(waUrl(defaultMsg), "_blank");
 
-  // Counters animation
+  // =============================
+  // CALCULATOR
+  // =============================
+  const calcService = document.getElementById("calcService");
+  const calcQty = document.getElementById("calcQty");
+  const calcTotal = document.getElementById("calcTotal");
+
+  function roundTo1000(n){
+    if(!Number.isFinite(n) || n <= 0) return 1000;
+    return Math.max(1000, Math.round(n / 1000) * 1000);
+  }
+
+  function calcPrice(){
+    const svc = calcService.value;
+    const qty = roundTo1000(parseInt(calcQty.value || "1000", 10));
+    calcQty.value = qty;
+
+    const per = PRICES[svc] || 0;
+    const total = (qty / 1000) * per;
+    calcTotal.textContent = total.toLocaleString();
+    return {svc, qty, total};
+  }
+
+  function orderFromCalculator(){
+    const {svc, qty, total} = calcPrice();
+    const serviceLabel = svc === "views" ? "Views Boost (Promotion)"
+                      : svc === "engagement" ? "Engagement Boost (Likes/Interaction)"
+                      : "Followers Growth (Targeted)";
+
+    const msg = `Hi, I want to order from Balala Folo ✅
+
+Service: ${serviceLabel}
+Quantity: ${qty}
+Total (service fee): ${total} MAD
+Niche: (Gaming/Music/Business/Personal)
+Country: (target)
+IG: @username
+
+Notes:`;
+    window.open(waUrl(msg), "_blank");
+  }
+
+  calcService.addEventListener("change", calcPrice);
+  calcQty.addEventListener("input", calcPrice);
+  calcPrice();
+
+  // =============================
+  // COUNTERS ANIMATION
+  // =============================
   function animateCount(id, target, suffix=""){
     const el = document.getElementById(id);
     const start = 0;
@@ -521,10 +873,46 @@ Details: ${details || "—"}
     }
     requestAnimationFrame(step);
   }
-  // عدّل هاد الأرقام على حساب الخدمة ديالك
+  // بدّل هاد الأرقام على حساب خدمتك
   animateCount("c1", 1280, "+");
   animateCount("c2", 980000, "+");
   animateCount("c3", 420, "+");
+
+  // =============================
+  // BEFORE/AFTER BARS
+  // =============================
+  const beforeBar = document.getElementById("beforeBar");
+  const afterBar = document.getElementById("afterBar");
+  setTimeout(() => {
+    beforeBar.style.width = "28%";
+    afterBar.style.width = "78%";
+  }, 250);
+
+  // =============================
+  // OFFER TIMER (Daily reset)
+  // =============================
+  function startDailyTimer(){
+    // Countdown to midnight local time
+    const now = new Date();
+    const end = new Date();
+    end.setHours(23,59,59,999);
+
+    function tick(){
+      const t = end - new Date();
+      const total = Math.max(0, t);
+      const h = String(Math.floor(total / 3600000)).padStart(2,"0");
+      const m = String(Math.floor((total % 3600000) / 60000)).padStart(2,"0");
+      const s = String(Math.floor((total % 60000) / 1000)).padStart(2,"0");
+      document.getElementById("timer").textContent = `${h}:${m}:${s}`;
+      if(total <= 0) return;
+      requestAnimationFrame(tick);
+    }
+    tick();
+  }
+  startDailyTimer();
+
+  // Footer year
+  document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
